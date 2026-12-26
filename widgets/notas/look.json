@@ -1,0 +1,56 @@
+{
+ "level": 3,
+ "use": "personal",
+ "core": "own notes in the person words, newest first, with their day; add a note by typing or sharing; delete a note",
+ "asked": "estilo iPhone",
+ "theme": null,
+ "manner": "estilo iPhone",
+ "play": false,
+ "build": "groceries",
+ "ideas": [
+  {
+   "name": "Bloc con cabecera",
+   "body": "iPhone card: yellow band as the head, notes under it",
+   "move": "colors",
+   "holds": "the band holds the count of notes",
+   "own": true,
+   "ground": "#FFFFFF, #FFD60A, #8A6100, #1C1C1E, #2C2C2E, #FFD60A",
+   "rows": "text in 2 lines, day under it",
+   "fit": 5,
+   "calm": false
+  },
+  {
+   "name": "Etiqueta de fecha",
+   "body": "iPhone card: a day tag before each note",
+   "move": "tag",
+   "holds": "the tag holds the day",
+   "own": true,
+   "ground": "#FFFFFF, #FFD60A, #8A6100, #1C1C1E, #2C2C2E, #FFD60A",
+   "rows": "tag, then text",
+   "fit": 4,
+   "calm": false
+  },
+  {
+   "name": "Hoja amarilla",
+   "body": "iPhone card: newest note large, the others under it",
+   "move": "plate",
+   "holds": "the plate holds the newest note",
+   "own": true,
+   "ground": "#FFFFFF, #FFD60A, #8A6100, #1C1C1E, #2C2C2E, #FFD60A",
+   "rows": "text, day",
+   "fit": 3,
+   "calm": false
+  },
+  {
+   "name": "Lista blanca",
+   "body": "iPhone card: title and notes alone",
+   "move": "plate",
+   "holds": "the head says the count",
+   "own": true,
+   "ground": "#FFFFFF, #FFD60A, #8A6100, #1C1C1E, #2C2C2E, #FFD60A",
+   "rows": "text, day",
+   "fit": 4,
+   "calm": true
+  }
+ ]
+}

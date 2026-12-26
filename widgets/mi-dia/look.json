@@ -1,0 +1,56 @@
+{
+ "level": 3,
+ "use": "personal",
+ "core": "checklist of the day activities, each with a real tick; how many are done today; ticks reset each day; add an activity",
+ "asked": "estilo iPhone",
+ "theme": null,
+ "manner": "estilo iPhone",
+ "play": false,
+ "build": "groceries",
+ "ideas": [
+  {
+   "name": "Tarjeta con barra",
+   "body": "iPhone card: big count, a capsule bar, then rows",
+   "move": "level",
+   "holds": "bar length is the share done",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #0A66E0, #1C1C1E, #2C2C2E, #5EA9FF",
+   "rows": "round tick, name, hairline",
+   "fit": 5,
+   "calm": false
+  },
+  {
+   "name": "Tarjeta con segmentos",
+   "body": "iPhone card: count over one segment for each activity, then rows",
+   "move": "tiles",
+   "holds": "each segment is one activity",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #0A66E0, #1C1C1E, #2C2C2E, #5EA9FF",
+   "rows": "round tick, name",
+   "fit": 4,
+   "calm": false
+  },
+  {
+   "name": "Tarjeta con puntos",
+   "body": "iPhone card: rows under seven day dots",
+   "move": "dots",
+   "holds": "a dot is the share done that day",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #0A66E0, #1C1C1E, #2C2C2E, #5EA9FF",
+   "rows": "round tick, name",
+   "fit": 3,
+   "calm": false
+  },
+  {
+   "name": "Lista blanca",
+   "body": "iPhone card: count and rows alone",
+   "move": "plate",
+   "holds": "the number is what is left",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #0A66E0, #1C1C1E, #2C2C2E, #5EA9FF",
+   "rows": "round tick, name",
+   "fit": 4,
+   "calm": true
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "level": 3,
+ "use": "personal",
+ "core": "to-do list: open items each with a real tick; how many are open; add an item by typing; clear the done ones",
+ "asked": "estilo iPhone",
+ "theme": null,
+ "manner": "estilo iPhone",
+ "play": false,
+ "build": "groceries",
+ "ideas": [
+  {
+   "name": "Tarjeta de pendientes",
+   "body": "iPhone card: large count at the top corner, then rows",
+   "move": "plate",
+   "holds": "the number is what is open",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #C2410C, #1C1C1E, #2C2C2E, #FF9F0A",
+   "rows": "round tick, name, hairline",
+   "fit": 5,
+   "calm": false
+  },
+  {
+   "name": "Placa de color",
+   "body": "iPhone card: colored plate with the count beside the rows",
+   "move": "plate",
+   "holds": "the plate holds the open count",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #C2410C, #1C1C1E, #2C2C2E, #FF9F0A",
+   "rows": "round tick, name",
+   "fit": 4,
+   "calm": false
+  },
+  {
+   "name": "Avance de lista",
+   "body": "iPhone card: capsule bar over the rows",
+   "move": "level",
+   "holds": "bar is the share done",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #C2410C, #1C1C1E, #2C2C2E, #FF9F0A",
+   "rows": "round tick, name",
+   "fit": 3,
+   "calm": false
+  },
+  {
+   "name": "Lista blanca",
+   "body": "iPhone card: title and rows alone",
+   "move": "plate",
+   "holds": "the head says the count",
+   "own": true,
+   "ground": "#FFFFFF, #F2F2F7, #C2410C, #1C1C1E, #2C2C2E, #FF9F0A",
+   "rows": "round tick, name",
+   "fit": 4,
+   "calm": true
+  }
+ ]
+}
